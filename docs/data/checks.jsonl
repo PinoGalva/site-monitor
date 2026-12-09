@@ -1,7 +1,3 @@
-{"url":"https://www.posizionamento-seo.com/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-11-25T00:52:29+00:00","site":"Posizionamento SEO"}
-{"url":"https://www.posizionamento-seo.com/llms.txt","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-11-25T00:52:29+00:00","site":"Posizionamento SEO"}
-{"url":"https://www.posizionamento-seo.com/blog/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-11-25T00:52:29+00:00","site":"Posizionamento SEO"}
-{"url":"https://www.posizionamento-seo.com/consulente-seo/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-11-25T00:52:29+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/","ok":true,"status":200,"ttfb":903,"total":1526,"err":null,"t":"2026-11-25T09:18:03+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/llms.txt","ok":true,"status":200,"ttfb":513,"total":532,"err":null,"t":"2026-11-25T09:18:03+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/blog/","ok":true,"status":200,"ttfb":3000,"total":3585,"err":null,"t":"2026-11-25T09:18:03+00:00","site":"Posizionamento SEO"}
@@ -142,3 +138,7 @@
 {"url":"https://www.posizionamento-seo.com/llms.txt","ok":true,"status":200,"ttfb":511,"total":521,"err":null,"t":"2026-12-08T23:48:02+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/blog/","ok":true,"status":200,"ttfb":900,"total":1444,"err":null,"t":"2026-12-08T23:48:02+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/consulente-seo/","ok":true,"status":200,"ttfb":825,"total":1391,"err":null,"t":"2026-12-08T23:48:02+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/","ok":true,"status":200,"ttfb":1130,"total":1720,"err":null,"t":"2026-12-09T07:59:49+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/llms.txt","ok":true,"status":200,"ttfb":503,"total":512,"err":null,"t":"2026-12-09T07:59:49+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/blog/","ok":true,"status":200,"ttfb":923,"total":1460,"err":null,"t":"2026-12-09T07:59:49+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/consulente-seo/","ok":true,"status":200,"ttfb":872,"total":1436,"err":null,"t":"2026-12-09T07:59:49+00:00","site":"Posizionamento SEO"}
