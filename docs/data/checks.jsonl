@@ -194,3 +194,7 @@
 {"url":"https://www.posizionamento-seo.com/llms.txt","ok":true,"status":200,"ttfb":534,"total":544,"err":null,"t":"2026-12-25T14:19:19+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/blog/","ok":true,"status":200,"ttfb":917,"total":1477,"err":null,"t":"2026-12-25T14:19:19+00:00","site":"Posizionamento SEO"}
 {"url":"https://www.posizionamento-seo.com/consulente-seo/","ok":true,"status":200,"ttfb":832,"total":1388,"err":null,"t":"2026-12-25T14:19:19+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-12-25T19:56:57+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/llms.txt","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-12-25T19:56:57+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/blog/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-12-25T19:56:57+00:00","site":"Posizionamento SEO"}
+{"url":"https://www.posizionamento-seo.com/consulente-seo/","ok":false,"status":null,"ttfb":null,"total":null,"err":"URLError: <urlopen error [Errno 101] Network is unreachable>","t":"2026-12-25T19:56:57+00:00","site":"Posizionamento SEO"}
